@@ -8,7 +8,7 @@ WebAssembly, so the browser and the server compute the same totals and refuse th
 input with the same messages. The front end is a thin TypeScript layer over a client
 generated from the server's `/openapi.json`.
 
-It is built with the published Eider toolchain (0.7.0, `eider = "0.7"`) and the libraries
+It is built with the published Eider toolchain (0.7.0, `eider = "0.8"`) and the libraries
 at their v0.7.0 tags: [eider-http](https://github.com/klxdev/eider-http),
 [eider-openapi](https://github.com/klxdev/eider-openapi),
 [eider-rpc](https://github.com/klxdev/eider-rpc) and

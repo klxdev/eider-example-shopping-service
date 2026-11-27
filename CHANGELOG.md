@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0
+
+For Eider 0.8: the version and the `eider` series move to 0.8 with the toolchain; no source changes.
+
 ## 0.7.2
 
 - eider-http 0.7.4 (https and wss, `Content-Encoding`); the lock now holds eider-tls and the toolchain's crypto package, which eider-http depends on. For Eider 0.7.6.
