@@ -1,7 +1,7 @@
 //! shared/validate: the checks on what a shopper types, shared by the server (which
 //! enforces them) and the web page (which shows them before a request is sent).
 
-import std.serial
+import std.serialization
 import std.strings
 import std.validate as sv
 import json

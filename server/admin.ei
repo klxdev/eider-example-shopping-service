@@ -8,7 +8,7 @@
 //! change is error -32001 with the shared rule's message, and the `data` member names the
 //! rule's code (shared.code).
 
-import std.serial
+import std.serialization
 import json
 import rpc.jsonrpc
 import rpc.service

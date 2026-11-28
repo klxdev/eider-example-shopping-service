@@ -21,7 +21,7 @@
 //! (validate.MAX_QTY, money.MAX_CENTS, ...), so the description states the same rules the
 //! code enforces. Errors are RFC 9457 problem+json throughout.
 
-import std.serial
+import std.serialization
 import std.time
 import json
 import http

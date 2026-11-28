@@ -96,13 +96,13 @@ JSON and in JavaScript.
   every response through `openapi.check_response` against its operation.
 - **Opt-in serialization.** Records say `@[derive(Serialize)]` (responses) or
   `@[derive(Serialize, Deserialize)]` (request bodies, admin parameters), and eider-json writes
-  and reads them (`json.to_bytes`/`json.to_string`, `json.from_bytes`) through `std/serial`:
+  and reads them (`json.to_bytes`/`json.to_string`, `json.from_bytes`) through `std/serialization`:
   the API's responses, the admin API's parameters and results, the request bodies and the
   WebAssembly module's answers (`shared-wasm/wire.ei`) come from the records' fields by
   comptime reflection, and a field with no impl is a compile error with its path.
-  `@[serial(name = "price_cents")]`, `@[json(flatten)]` (an order's customer, the `ok` of a wire
-  reply) and `@[serial(skip)]` shape them; `Money` is a bare number of cents through a per-field adapter,
-  `@[serial(with = money)]` (`shared/money.ei`'s `serialize`/`deserialize`, which read through the
+  `@[serialization(name = "price_cents")]`, `@[json(flatten)]` (an order's customer, the `ok` of a wire
+  reply) and `@[serialization(skip)]` shape them; `Money` is a bare number of cents through a per-field adapter,
+  `@[serialization(with = money)]` (`shared/money.ei`'s `serialize`/`deserialize`, which read through the
   range check), with its schema beside the API's in `server/api.ei`.
 - **Sharing code through WebAssembly.** `eider build --wasm shared-wasm/wasm.ei` compiles the
   same modules the server imports. The page checks quantities against stock, validates the

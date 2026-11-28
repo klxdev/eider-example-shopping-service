@@ -4,7 +4,7 @@
 //! codes exist without asking each other. Codes are compared after `normalize` (trimmed,
 //! upper case), so " save10" is SAVE10.
 
-import std.serial
+import std.serialization
 import std.strings
 import shared
 import shared.money
