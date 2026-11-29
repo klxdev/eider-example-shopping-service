@@ -15,13 +15,13 @@ path = "../shared"
 # the request bodies' derived decoders, and reading JSON in the end-to-end test; pure
 [deps.json]
 git = "https://github.com/klxdev/eider-json.git"
-version = "0.8.0"
+version = "0.8.1"
 
 # the server (sockets, deadlines, worker threads), the client of the end-to-end test, and
 # the middleware (access log, metrics)
 [deps.http]
 git = "https://github.com/klxdev/eider-http.git"
-version = "0.8.0"
+version = "0.8.2"
 uses = ["clock", "fs", "io", "net", "threads"]
 
 # structured logging (the startup and shutdown lines, the access log's Logger): eider-http's
@@ -34,14 +34,14 @@ uses = ["io", "clock"]
 # operations, validation and /openapi.json: pure, granted nothing
 [deps.openapi]
 git = "https://github.com/klxdev/eider-openapi.git"
-version = "0.8.0"
+version = "0.8.1"
 
 # JSON-RPC 2.0 (the admin API): the server side needs nothing, but the client in the same
 # module uses the network (TODO(eider-rpc#2), eider-lang#60: grants per imported module)
 [deps.rpc]
 git = "https://github.com/klxdev/eider-rpc.git"
-version = "0.8.0"
-uses = ["net", "io", "clock"]
+version = "0.8.1"
+uses = ["net", "io", "clock", "threads"]
 
 # `eider lint` (scripts/test.sh): every lint is an error here, so a new finding fails the tests;
 # there is nothing to allow

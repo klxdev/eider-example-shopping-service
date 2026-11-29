@@ -11,7 +11,7 @@ path = "../shared"
 # the answers' derived JSON (wire.ei); pure, granted nothing
 [deps.json]
 git = "https://github.com/klxdev/eider-json.git"
-version = "0.8.0"
+version = "0.8.1"
 
 # `eider lint` (scripts/test.sh): every lint is an error here, so a new finding fails the tests;
 # there is nothing to allow
