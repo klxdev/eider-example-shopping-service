@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0
+
+For Eider 0.9: the version and the `eider` series move to 0.9 with the toolchain; no source changes.
+
 ## 0.8.1
 
 For Eider 0.8.1: `std/serial` is now `std/serialization` and the attribute `@[serial(...)]` is `@[serialization(...)]` (#207; the old names are removed, no alias). Sources that name the module or the attribute are migrated; nothing else changes.
