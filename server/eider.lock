@@ -3,9 +3,9 @@ version = 1
 
 [[package]]
 name = "compression"
-version = "0.8.0"
-source = "git+https://github.com/klxdev/eider-compression.git#84a7a19df2650b27b5ae93018bc599adb2d1c36e"
-hash = "sha256-44a17c9afe806fc3a4061d7480fbdff5bce8c83e1b06b9f52a9f685a022c2fd3"
+version = "0.9.0"
+source = "git+https://github.com/klxdev/eider-compression.git#0aed06843184ee9b47514fc13d4eb38e79d0fe7c"
+hash = "sha256-21b2f08e6f92ab82e53e8df44afc3991fc20df5516fdc89fb0304c10c72afeed"
 deps = []
 grants = ["io", "clock"]
 
@@ -18,49 +18,49 @@ grants = ["io"]
 
 [[package]]
 name = "http"
-version = "0.8.2"
-source = "git+https://github.com/klxdev/eider-http.git#0049896cb3b292b1ed2821041161980f3869f6c7"
-hash = "sha256-974f039259d431a01fe26655beed478804f14ecc2d4d5ea6ea89ff7139a11d9f"
+version = "0.9.0"
+source = "git+https://github.com/klxdev/eider-http.git#2221b69cc46ecac70e6e796443a994b3ae67d47d"
+hash = "sha256-b260ddb533eeffd1e908e41d3e24df7a81c6ec1ebad2d984aca75583169ae5da"
 deps = ["json", "logging", "compression", "tls", "crypto"]
 grants = ["clock", "fs", "io", "net", "threads"]
 
 [[package]]
 name = "json"
-version = "0.8.1"
-source = "git+https://github.com/klxdev/eider-json.git#e3abe3c0152a3a4729708eea7f6e9aee9eac5153"
-hash = "sha256-3268192428e34354d44c46385cbf78e8c79cc9652b19f041b06756bc66326234"
+version = "0.9.0"
+source = "git+https://github.com/klxdev/eider-json.git#5b131ea9d6949199b00bc5abbb6645e1cd1f332d"
+hash = "sha256-5781398f47545423c94eb3502a9cdec0aa4dc6d1087db74a0f112038d2a5cd21"
 deps = []
 grants = []
 
 [[package]]
 name = "logging"
-version = "0.8.0"
-source = "git+https://github.com/klxdev/eider-logging.git#6897411393f1297b90b9a3b9df5f1b1e08da4ac7"
-hash = "sha256-7ea05773daf3eba770a1bd010819528faabd747f5fa9f7b343d407daecb17d09"
+version = "0.9.0"
+source = "git+https://github.com/klxdev/eider-logging.git#89b1f293ff9a358faae3a1bf3866e5c68d2babb0"
+hash = "sha256-cd1f93431980a9f76296e1080b0664e8ae456eb54be9901b610d650b8d0fbfa4"
 deps = []
 grants = ["io", "clock"]
 
 [[package]]
 name = "openapi"
-version = "0.8.1"
-source = "git+https://github.com/klxdev/eider-openapi.git#b430643831be70406b946c91ac1028f47488563f"
-hash = "sha256-614091f22636020faa272c5206ee974a47799d285824b534ddbcbfaebdc853b0"
+version = "0.9.0"
+source = "git+https://github.com/klxdev/eider-openapi.git#fa244820d1327f30ab1736b1dba19ec39288554d"
+hash = "sha256-1b0c890d2c33d90961be457fd85e53ee879d02e735a5fb108682bf423661ff2e"
 deps = ["http", "json"]
 grants = []
 
 [[package]]
 name = "proto"
-version = "0.8.0"
-source = "git+https://github.com/klxdev/eider-proto.git#2557ac471cf6a7c6343186a27c26b4a287203424"
-hash = "sha256-984f4b075bdc47d3753585a54a260a5458c756dd2368cd08a552e86cab19ad38"
+version = "0.9.0"
+source = "git+https://github.com/klxdev/eider-proto.git#4fc6afc70be51593cf232101dea5e4c0256cec1f"
+hash = "sha256-e9a91a156ceafcdcf1521d678c7186d45572be2e001060ff6f3d2968fbf9fde6"
 deps = []
 grants = []
 
 [[package]]
 name = "rpc"
-version = "0.8.1"
-source = "git+https://github.com/klxdev/eider-rpc.git#632ee574f6a9f3bd904901aa1c525f0b1515036c"
-hash = "sha256-f670048afaf0580ddb0285c0f12e6bb350643998723d444edfd99a93c958a74e"
+version = "0.9.0"
+source = "git+https://github.com/klxdev/eider-rpc.git#26a72d8a4effbf39c4e64af354c58e2bfac71cc2"
+hash = "sha256-d9c87a448f0be6b39563626de4a0bfce78a5c1b88771b11a430b29646ac15f43"
 deps = ["http", "json", "proto", "compression"]
 grants = ["net", "io", "clock", "threads"]
 
@@ -73,8 +73,8 @@ grants = []
 
 [[package]]
 name = "tls"
-version = "0.8.0"
-source = "git+https://github.com/klxdev/eider-tls.git#821b091afaf3f96265b95d1ea7fd546c0408e3ed"
-hash = "sha256-01e608245e9c24246194027c5d2590c117cb41cedda58bddf8da128f9f68c3f5"
+version = "0.9.0"
+source = "git+https://github.com/klxdev/eider-tls.git#a9e41b1fcbdfd548dbaf56fe29d2457cfec242ed"
+hash = "sha256-0a3e6930b29c1a5d5802a96922fa62fbfc10b181a14afe9c0835b2eff140a65a"
 deps = ["crypto"]
 grants = ["net", "io", "clock", "fs"]
